@@ -23,8 +23,6 @@ const locale = Astro.params.locale as Locale;
 const labels = {
   title: text(cvLabels.title, locale),
   subtitle: text(cvLabels.subtitle, locale),
-  download: text(cvLabels.download, locale),
-  downloadRirekisho: text(cvLabels.downloadRirekisho, locale),
   rangeSince: text(cvLabels.rangeSince, locale),
   rangeBetween: text(cvLabels.rangeBetween, locale),
   rangeAt: text(cvLabels.rangeAt, locale),
@@ -81,32 +79,6 @@ const range = (from: string | null, to: string | null, section: string) =>
         </span>
         {` · ${contact.join(' · ')}`}
       </p>
-    </div>
-    <div class="no-print flex flex-col items-start gap-2 self-end">
-      <a
-        href={`/static/cv-${locale}.pdf`}
-        download={`cv-${site.author.toLowerCase().replaceAll(' ', '-')}-${locale}.pdf`}
-        class="group inline-flex items-center gap-3 text-sm text-ink-soft transition-colors hover:text-primary"
-      >
-        <span
-          aria-hidden="true"
-          class="h-1.5 w-1.5 rounded-full bg-ink-mute transition-colors group-hover:bg-primary"
-        />
-        {labels.download}
-      </a>
-      {locale === 'ja' && (
-        <a
-          href="/static/rirekisho.pdf"
-          download={`rirekisho-${site.author.toLowerCase().replaceAll(' ', '-')}.pdf`}
-          class="group inline-flex items-center gap-3 text-sm text-ink-mute transition-colors hover:text-primary"
-        >
-          <span
-            aria-hidden="true"
-            class="h-1.5 w-1.5 rounded-full bg-ink-mute/60 transition-colors group-hover:bg-primary"
-          />
-          {labels.downloadRirekisho}
-        </a>
-      )}
     </div>
   </header>
 

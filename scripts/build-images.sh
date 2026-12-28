@@ -41,7 +41,3 @@ magick -size 1200x630 "xc:$CANVAS" \
   -quality 88 "$OUT"
 
 echo "wrote $OUT ($(du -h "$OUT" | cut -f1))"
-
-CV_OUT="pdf/portrait.jpg"
-magick "$SRC" -resize 864x1536! -crop 512x630+124+417 +repage -quality 88 "$CV_OUT"
-echo "wrote $CV_OUT ($(du -h "$CV_OUT" | cut -f1))"

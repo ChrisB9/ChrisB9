@@ -30,10 +30,6 @@ jobs:
       - run: npm ci
       - run: hk check --all
 
-      - name: Install CJK fonts for the Japanese CV
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y --no-install-recommends fonts-noto-cjk
       - run: mise run build
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:

@@ -10,16 +10,6 @@
       "de": "Christian Rodriguez Benthake",
       "ja": "クリスティアン・ロドリゲス・ベンターケ"
     },
-    "download": {
-      "en": "Download as PDF",
-      "de": "Als PDF herunterladen",
-      "ja": "PDF をダウンロード"
-    },
-    "downloadRirekisho": {
-      "en": "履歴書 (Japanese format)",
-      "de": "履歴書 (japanisches Format)",
-      "ja": "履歴書をダウンロード"
-    },
     "rangeSince": {
       "en": "since {from}",
       "de": "seit {from}",
@@ -133,15 +123,15 @@
       },
       "items": {
         "en": [
-          "Languages: PHP, JavaScript/TypeScript, Rust, Dart/Flutter, SQL (MySQL/MSSQL), Shell, HTML/CSS (Tailwind, ShadCN), C, C#",
+          "Languages: PHP, JavaScript/TypeScript, Go, Rust, Dart/Flutter, SQL (MySQL/MSSQL), Shell, HTML/CSS (Tailwind, ShadCN), C, C#",
           "Tools: Docker, Linux, GitHub/GitLab, JetBrains IDEs, Zed, Claude Code"
         ],
         "de": [
-          "Sprachen: PHP, JavaScript/TypeScript, Rust, Dart/Flutter, SQL (MySQL/MSSQL), Shell, HTML/CSS (Tailwind, ShadCN), C, C#",
+          "Sprachen: PHP, JavaScript/TypeScript, Go, Rust, Dart/Flutter, SQL (MySQL/MSSQL), Shell, HTML/CSS (Tailwind, ShadCN), C, C#",
           "Tools: Docker, Linux, GitHub/GitLab, JetBrains IDEs, Zed, Claude Code"
         ],
         "ja": [
-          "言語: PHP、JavaScript/TypeScript、Rust、Dart/Flutter、SQL（MySQL/MSSQL）、Shell、HTML/CSS（Tailwind、ShadCN）、C、C#",
+          "言語: PHP、JavaScript/TypeScript、Go、Rust、Dart/Flutter、SQL（MySQL/MSSQL）、Shell、HTML/CSS（Tailwind、ShadCN）、C、C#",
           "ツール: Docker、Linux、GitHub/GitLab、JetBrains IDE、Zed、Claude Code"
         ]
       }
@@ -578,7 +568,7 @@
       "id": "lauer-repair",
       "section": "freelance",
       "from": "2015",
-      "to": "2018",
+      "to": "2019",
       "org": {
         "en": "Lauer-Repair GmbH",
         "de": "Lauer-Repair GmbH",
@@ -890,6 +880,42 @@
           "言語をまたぐ対戦: 一方は英語、一方は日本語でプレイし、しりとりの連鎖は常にかなで管理",
           "単語選択は継続可能性・学習価値・頻度で評価し、安全な語がある限り「ん」で終わる語は返さない",
           "2 層の語彙データ: CPU が使い学習にも用いる約 22,500 語の厳選プールと、かな単位のシャードで読み込む JMdict 全体の受理用セット。珍しい語も入力は受理されるが、CPU が使うことはない"
+        ]
+      }
+    },
+    {
+      "id": "kotonoha",
+      "section": "project",
+      "from": null,
+      "to": null,
+      "org": {
+        "en": "kotonoha",
+        "de": "kotonoha",
+        "ja": "kotonoha"
+      },
+      "url": null,
+      "onTimeline": false,
+      "onPdf": true,
+      "summary": {
+        "en": "Japanese reading and writing trainer as a desktop app.",
+        "de": "Japanisch-Lernapp für Lesen und Schreiben als Desktop-Anwendung.",
+        "ja": "日本語の読み書き学習アプリ（デスクトップ）。"
+      },
+      "bullets": {
+        "en": [
+          "Rust Linux app with GTK GUI to support learning while working",
+          "Imports large word sets into SQLite",
+          "Tokenisation and furigana enrichment, plus a grammar pattern matcher"
+        ],
+        "de": [
+          "Rust-Linux-App mit GTK-Oberfläche, die das Lernen neben der Arbeit unterstützt",
+          "Import großer Wortschatz-Datenbestände in SQLite",
+          "Tokenisierung und Furigana-Anreicherung sowie ein Grammatik-Pattern-Matcher"
+        ],
+        "ja": [
+          "作業中の学習を支援するRust製Linuxアプリ（GTK GUI）",
+          "大規模な語彙データをSQLiteへインポート",
+          "形態素解析とふりがな付与、文法パターンマッチャー"
         ]
       }
     },
