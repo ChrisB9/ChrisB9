@@ -4,8 +4,6 @@ hk = "2.1.0"
 pkl = "latest"
 actionlint = "latest"
 zizmor = "latest"
-typst = "0.15.1"
-age = "latest"
 
 [env]
 
@@ -20,21 +18,8 @@ description = "Run the dev server on http://localhost:4321"
 run = "npm run dev"
 
 [tasks.build]
-description = "Build the CV PDFs, then the static site into dist/"
-depends = ["build-pdf"]
+description = "Build the static site into dist/"
 run = "npm run build"
-
-[tasks.build-pdf]
-description = "Typeset the CV PDFs from cv.json into public/static/"
-run = "node scripts/build-pdf.mjs"
-
-[tasks.personal]
-description = "Edit the encrypted personal data behind the 履歴書"
-run = "node scripts/personal.mjs"
-
-[tasks.rirekisho]
-description = "Build the filled-in 履歴書 into out/ (asks for the passphrase; never published)"
-run = "node scripts/build-rirekisho.mjs"
 
 [tasks.preview]
 description = "Serve the built output"
